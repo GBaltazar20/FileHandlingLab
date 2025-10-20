@@ -16,5 +16,14 @@ namespace FileHandlingLab
         {
             InitializeComponent();
         }
+
+        private void btnRegister_Click(object sender, EventArgs e)
+        {
+            try 
+            {
+                string path = @"C: \StudentRecords.txt";
+                
+            
+        }
     }
 }
