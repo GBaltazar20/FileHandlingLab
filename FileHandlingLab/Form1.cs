@@ -29,6 +29,10 @@ namespace FileHandlingLab
             using (StreamReader streamReader = File.OpenText(path))
             {
                 string _getText = "";
+                if (File.Exists(path)) 
+                {
+                    lvShowText.Items.Clear();
+                }
                 while ((_getText = streamReader.ReadLine()) != null)
                 {
                     Console.WriteLine(_getText);
