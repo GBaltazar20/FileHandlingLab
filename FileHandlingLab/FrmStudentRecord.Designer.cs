@@ -40,26 +40,29 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(12, 18);
+            this.label1.Location = new System.Drawing.Point(16, 22);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(106, 20);
+            this.label1.Size = new System.Drawing.Size(128, 25);
             this.label1.TabIndex = 0;
             this.label1.Text = "New Record";
             // 
             // lvRecords
             // 
             this.lvRecords.HideSelection = false;
-            this.lvRecords.Location = new System.Drawing.Point(16, 41);
+            this.lvRecords.Location = new System.Drawing.Point(21, 50);
+            this.lvRecords.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.lvRecords.Name = "lvRecords";
-            this.lvRecords.Size = new System.Drawing.Size(303, 116);
+            this.lvRecords.Size = new System.Drawing.Size(403, 142);
             this.lvRecords.TabIndex = 1;
             this.lvRecords.UseCompatibleStateImageBehavior = false;
             // 
             // btnRegister
             // 
-            this.btnRegister.Location = new System.Drawing.Point(344, 41);
+            this.btnRegister.Location = new System.Drawing.Point(459, 50);
+            this.btnRegister.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(75, 23);
+            this.btnRegister.Size = new System.Drawing.Size(100, 28);
             this.btnRegister.TabIndex = 2;
             this.btnRegister.Text = "Register";
             this.btnRegister.UseVisualStyleBackColor = true;
@@ -67,34 +70,39 @@
             // 
             // btnFind
             // 
-            this.btnFind.Location = new System.Drawing.Point(344, 70);
+            this.btnFind.Location = new System.Drawing.Point(459, 86);
+            this.btnFind.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnFind.Name = "btnFind";
-            this.btnFind.Size = new System.Drawing.Size(75, 23);
+            this.btnFind.Size = new System.Drawing.Size(100, 28);
             this.btnFind.TabIndex = 3;
             this.btnFind.Text = "Find";
             this.btnFind.UseVisualStyleBackColor = true;
+            this.btnFind.Click += new System.EventHandler(this.btnFind_Click);
             // 
             // btnUpload
             // 
-            this.btnUpload.Location = new System.Drawing.Point(344, 99);
+            this.btnUpload.Location = new System.Drawing.Point(459, 122);
+            this.btnUpload.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnUpload.Name = "btnUpload";
-            this.btnUpload.Size = new System.Drawing.Size(75, 23);
+            this.btnUpload.Size = new System.Drawing.Size(100, 28);
             this.btnUpload.TabIndex = 4;
             this.btnUpload.Text = "Upload";
             this.btnUpload.UseVisualStyleBackColor = true;
+            this.btnUpload.Click += new System.EventHandler(this.btnUpload_Click);
             // 
             // FrmStudentRecord
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(431, 170);
+            this.ClientSize = new System.Drawing.Size(575, 209);
             this.Controls.Add(this.btnUpload);
             this.Controls.Add(this.btnFind);
             this.Controls.Add(this.btnRegister);
             this.Controls.Add(this.lvRecords);
             this.Controls.Add(this.label1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "FrmStudentRecord";
             this.Text = "FrmStudentRecord";
             this.ResumeLayout(false);

@@ -45,5 +45,11 @@ namespace FileHandlingLab
             {
                 DisplayToList();
             }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            FrmStudentRecord studentRecordForm = new FrmStudentRecord();
+            studentRecordForm.Show();
         }
+    }
     } 
